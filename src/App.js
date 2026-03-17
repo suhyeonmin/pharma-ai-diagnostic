@@ -947,6 +947,18 @@ function Results({ answers, onRestart }) {
         />
       ))}
 
+      <FadeIn delay={600 + results.length * 150 + 100}>
+        <div style={{ textAlign: "center", marginTop: 20 }}>
+          <button onClick={onRestart} style={{
+            all: "unset", cursor: "pointer", background: "transparent", color: COLORS.textMid,
+            padding: "11px 24px", borderRadius: 10, fontSize: 13, fontWeight: 500,
+            border: `1.5px solid ${COLORS.border}`,
+          }}>
+            다시 진단하기
+          </button>
+        </div>
+      </FadeIn>
+             
       <FadeIn delay={600 + results.length * 150 + 200}>
         <div style={{ textAlign: "center", marginTop: 18, fontSize: 11.5, color: COLORS.textMuted }}>
           민수현 · Pharma × AI Bridge Consultant · msh95622@gmail.com
